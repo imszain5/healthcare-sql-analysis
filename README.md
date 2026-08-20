@@ -20,3 +20,7 @@ patterns in patient admissions and hospital stays.
 
 ## Dataset
 Healthcare dataset from Kaggle
+
+## 📊 Tableau Dashboard
+View the interactive dashboard here:
+https://public.tableau.com/app/profile/syed.muhammad.zain.ul.abideen/viz/Book1_17872522476440/Dashboard1
